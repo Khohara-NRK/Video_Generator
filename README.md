@@ -256,25 +256,6 @@ python main.py "morning motivation"
 
 If you omit the argument, the script will prompt you for a niche in the terminal.
 
-### 6.2 Gradio web UI
-
-The Gradio app (`gradio_app.py`) provides a simple web interface:
-
-- Topic dropdown (Tech / Health / News / None)
-- Custom sub‑topic text field
-- **Status** area that streams all agent progress prints (research, script, images, voice, animation, assembly)
-- Video preview pane for the final MP4
-
-Run:
-
-```bash
-uv run python -m video_generator.gradio_app
-```
-
-Then open the URL printed by Gradio (usually `http://127.0.0.1:7860`).
-
----
-
 ## 7. Output Structure
 
 All generated assets are stored under `video_generator/output/`:
