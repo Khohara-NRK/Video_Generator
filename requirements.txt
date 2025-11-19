@@ -1,0 +1,18 @@
+# Multi-Agent Video Generator Requirements
+openai>=1.85.0
+agents>=0.0.17
+mcp>=1.9.3
+mcp-server-fetch>=2025.1.17
+python-dotenv>=1.1.0
+httpx>=0.28.1
+pillow>=11.2.1
+moviepy>=1.0.3
+numpy>=2.3.0
+requests>=2.32.4
+huggingface-hub>=0.32.4
+groq>=0.11.0
+ffmpeg-python>=0.2.0
+gtts>=2.5.0
+pydub>=0.25.1
+opencv-python>=4.8.0
+gradio>=4.44.0
