@@ -1,13 +1,13 @@
-# Multi‑Agent Short‑Video Generator (Groq + HF + OpenAI + Pollinations)
+# Multi‑Agent Short‑Video Generator (Groq + HF + OpenAI + Pollinations) N. R. Khoahra
 
 A focused, production‑style pipeline that turns a simple niche/topic into a fully rendered ~30‑second vertical video: researched hook, 6‑segment script, AI voiceover, AI images, animations, and final MP4 – all orchestrated by cooperating agents.
+Note: Based on the budget/tool use, long videos can also be created.
 
 This README explains:
 - What the project does and how the agents work together
 - Exactly what you need installed
 - Which API keys are required or optional
 - How to choose between the three image‑generation options (OpenAI / Hugging Face / Pollinations)
-- How to run from CLI or via the Gradio UI
 
 ---
 
@@ -45,7 +45,6 @@ Given a niche like “AI productivity tips” or “morning motivation”, the s
 The **`VideoGeneratorOrchestrator`** (`orchestrator.py`) coordinates all agents end‑to‑end.  
 You can use the system via:
 - **CLI** – `python main.py "your niche here"`  
-- **Gradio UI** – `python -m video_generator.gradio_app` (or a launcher script)
 
 ---
 
